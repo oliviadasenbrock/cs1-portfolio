@@ -21,7 +21,7 @@ This is my nineth Python program. It uses a 3 x 3 matrix and finds the unique so
 - Use a break statement
 
 ## Screenshot
-
+Screenshot (1).png
 
 ## Author
 Created by Olivia Dasenbrock as part of my Computer Science 1 coursework
